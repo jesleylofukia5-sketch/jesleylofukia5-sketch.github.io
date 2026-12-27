@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.jesleylofukia5_sketch.twa",
+      "sha256_cert_fingerprints": [
+        "8B:DC:B9:0B:CD:4E:1E:A9:47:8A:E8:C0:71:E2:B6:96:81:7D:05:59:87:61:38:C7:D8:5A:31:72:F1:0D:AF:47",
+        "80:7F:23:8A:D6:9D:FD:C7:9F:84:57:E0:4C:E8:91:5A:41:D6:3C:4E:22:6D:BE:E5:AF:6D:69:A7:42:AF:BD:DE"
+      ]
+    }
+  }
+]
